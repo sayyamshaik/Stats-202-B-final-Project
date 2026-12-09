@@ -4,11 +4,12 @@ Student ID 281156184, Muhammad Sayyam. Dataset D02 (Lab turnaround). Decision-ma
 | File | Contents |
 |---|---|
 | 281156184_MuhammadSayyam_D02_report.pdf | Final report |
-| 281156184_MuhammadSayyam_D02.ipynb | Notebook: cleaning, analysis and figures, with outputs |
-| 281156184_MuhammadSayyam_D02_raw.csv | Original dataset, unchanged |
-| 281156184_MuhammadSayyam_D02_site_lookup.csv | Site lookup (N 30%, C 40%, S 30%), written by the notebook |
-| 281156184_MuhammadSayyam_D02_cleaned.csv | Cleaned, merged dataset, written by the notebook |
-| figures/ | Figures 1-7 used in the report, written by the notebook |
+| 281156184_Sayyam_D02.ipynb | Notebook: cleaning, analysis and figures |
+| D02_lab_turnaround.csv | Original dataset from Moodle (the file the notebook reads) |
+| 281156184_MuhammadSayyam_D02_raw.csv | Same original dataset, renamed StudentID_Name_DatasetCode |
+| 281156184_MuhammadSayyam_D02_site_lookup.csv | Site lookup (N 30%, C 40%, S 30%) |
+| 281156184_MuhammadSayyam_D02_cleaned.csv | Cleaned, merged dataset |
+| figures/ | Figures 1-7 used in the report |
 
-**To reproduce:** put the notebook and the raw CSV in the same folder and run all cells
+**To reproduce:** open 281156184_Sayyam_D02.ipynb in the same folder as D02_lab_turnaround.csv and run all cells
 (Python 3 with pandas, numpy, scipy, statsmodels and matplotlib; Google Colab works as is).
